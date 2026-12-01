@@ -1,0 +1,37 @@
+[
+  {
+    "format": "docx",
+    "ok": true,
+    "size": 38006,
+    "valid_binary": true,
+    "filename": "ProjetAudit_GTM_Pack.docx"
+  },
+  {
+    "format": "pdf",
+    "ok": true,
+    "size": 8530,
+    "valid_binary": true,
+    "filename": "ProjetAudit_GTM_Pack.pdf"
+  },
+  {
+    "format": "pptx",
+    "ok": true,
+    "size": 106169,
+    "valid_binary": true,
+    "filename": "ProjetAudit_GTM_Pack.pptx"
+  },
+  {
+    "format": "json",
+    "ok": true,
+    "size": 8679,
+    "valid_binary": true,
+    "filename": "ProjetAudit_GTM_Pack.json"
+  },
+  {
+    "format": "txt",
+    "ok": true,
+    "size": 8160,
+    "valid_binary": true,
+    "filename": "ProjetAudit_GTM_Pack.txt"
+  }
+]

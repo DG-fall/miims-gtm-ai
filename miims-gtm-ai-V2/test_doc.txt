@@ -1,0 +1,8 @@
+MIIMS GTM AI — Plateforme de stratégie Go-To-Market assistée par IA.
+
+Notre plateforme réduit le temps de mise en marché de 40% selon une étude interne Q1 2024.
+Elle traite 10 000 requêtes par seconde sans latence mesurable (benchmark technique v2.1).
+Intégration native avec plus de 50 outils du marché, dont Salesforce, HubSpot et Marketo.
+Taux de satisfaction client de 98% sur plus de 500 déploiements (NPS Survey 2024).
+ROI moyen de 320% en 12 mois pour les entreprises de plus de 50 employés.
+Seule solution du marché offrant une IA explicable et entièrement auditée.

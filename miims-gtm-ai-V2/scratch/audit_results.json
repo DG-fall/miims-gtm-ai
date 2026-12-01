@@ -1,0 +1,67 @@
+[
+  {
+    "step": "auth_login",
+    "ok": true,
+    "detail": "token_len=188"
+  },
+  {
+    "step": "doc_upload",
+    "ok": true,
+    "detail": "uploaded=1 first_id=d405e1d5-66fe-4c48-813c-cedb204bcfdb status=uploaded"
+  },
+  {
+    "step": "doc_list",
+    "ok": true,
+    "detail": "count=1"
+  },
+  {
+    "step": "pipeline_status",
+    "ok": true,
+    "detail": "{\"total_documents\": 1, \"done\": 1, \"pending\": 0, \"processing\": 0, \"error\": 0, \"knowledge_items_count\": 1}"
+  },
+  {
+    "step": "knowledge_list",
+    "ok": true,
+    "detail": "count=1"
+  },
+  {
+    "step": "knowledge_summary",
+    "ok": false,
+    "detail": "404 Client Error: Not Found for url: http://127.0.0.1:8000/api/v1/projects/64bbe7a2-0bf5-4fb2-93c1-3054658a4160/knowledge/summary"
+  },
+  {
+    "step": "strategy_generate",
+    "ok": true,
+    "detail": "keys=['id', 'project_id', 'version', 'status', 'value_proposition', 'icp', 'key_messages', 'pain_points', 'benefits', 'objections', 'cta', 'approved_by']"
+  },
+  {
+    "step": "strategy_latest",
+    "ok": true,
+    "detail": "id=ea1a1602-9361-47cb-9579-a1a62c6f38f8 status=draft"
+  },
+  {
+    "step": "claims_generate",
+    "ok": false,
+    "detail": "502 Server Error: Bad Gateway for url: http://127.0.0.1:8000/api/v1/projects/64bbe7a2-0bf5-4fb2-93c1-3054658a4160/claims/generate"
+  },
+  {
+    "step": "claims_list",
+    "ok": true,
+    "detail": "count=0"
+  },
+  {
+    "step": "assets_generate",
+    "ok": true,
+    "detail": "count=6"
+  },
+  {
+    "step": "assets_list",
+    "ok": true,
+    "detail": "count=6"
+  },
+  {
+    "step": "audit_report",
+    "ok": true,
+    "detail": "{\"project_status\": \"DRAFT\", \"documents_count\": 1, \"knowledge_items_count\": 1, \"strategy_status\": \"draft\", \"strategy_version\": 1, \"claims_total\": 0, \"claims_verified\": 0, \"claims_disputed\": 0, \"claims_unverified\": 0, \"assets_count\": 6, \"exports_count\": 0, \"completeness_score\": 65, \"readiness_status\": \"in_progress\"}"
+  }
+]

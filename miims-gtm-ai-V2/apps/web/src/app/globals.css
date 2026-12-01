@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sidebar-bg: #0b2f49;
+  --color-sidebar-border: #17425f;
+  --color-sidebar-hover: #104365;
+  --color-sidebar-active: #126da5;
+  --color-sidebar-text: #bfd0dc;
+  --color-sidebar-textActive: #ffffff;
+
+  --color-surface-bg: #f2f6fa;
+  --color-surface-card: #ffffff;
+  --color-surface-border: #e4e7f0;
+  --color-surface-muted: #f1f3f9;
+
+  --color-brand-50: #f0f4ff;
+  --color-brand-100: #dbe4ff;
+  --color-brand-200: #bac8ff;
+  --color-brand-300: #91a7ff;
+  --color-brand-400: #748ffc;
+  --color-brand-500: #5c7cfa;
+  --color-brand-600: #0878bd;
+  --color-brand-700: #086aa7;
+  --color-brand-800: #075b8e;
+  --color-brand-900: #064b75;
+
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-card-hover: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+  --shadow-modal: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+:root {
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--color-surface-bg);
+  color: #111827;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 150ms ease-in-out;
+}
+
+.sidebar-item-default {
+  color: var(--color-sidebar-text);
+}
+.sidebar-item-default:hover {
+  color: var(--color-sidebar-textActive);
+  background-color: var(--color-sidebar-hover);
+}
+
+.sidebar-item-active {
+  color: var(--color-sidebar-textActive);
+  background-color: var(--color-sidebar-active);
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid #1486c8;
+  outline-offset: 2px;
+}

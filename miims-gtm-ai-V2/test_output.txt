@@ -1,0 +1,47 @@
+﻿=== HEALTH ===
+(200, {'status': 'ok', 'service': 'miims-gtm-ai'})
+
+=== REGISTER ===
+409 {'code': 'EMAIL_ALREADY_REGISTERED', 'message': 'Un compte existe déjà pour cet email.'}
+
+=== LOGIN ===
+200 {'access_token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJlMDMzMDFkOC1mMjMwLTRjMzItOWMxOS00ZWM4ODkwNTgyZDciLCJpYXQiOjE3OTUxNzIyMjIsImV4cCI6MTc5NTE3NTgyMn0.dKVxQX4Xiy89StO6UPrGiGobze31K54QrK6Z3L_KvkY', 'token_type': 'bearer', 'expires_in': 3600}
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6Ik ...
+
+=== CREATE PROJECT ===
+201 {'id': '03d17ad6-3da1-4602-9c46-d22257edc1ee', 'owner_id': 'e03301d8-f230-4c32-9c19-4ec8890582d7', 'name': 'Projet Test Pipeline', 'organization': None, 'product_service': 'Plateforme IA GTM', 'objective': 'Lancer en 6 mois', 'target_market': 'B2B SaaS', 'target_customer': 'Directeurs Marketing', 'primary_language': 'fr', 'privacy_level': 'INTERNAL', 'status': 'DRAFT', 'created_at': '2026-11-20T10:57:02', 'updated_at': '2026-11-20T10:57:02'}
+
+=== CREATE TEST TXT ===
+
+=== UPLOAD DOCUMENT ===
+201 [{'id': 'dd9b9742-fb4b-44ff-ba7c-bdc821841b4c', 'project_id': '03d17ad6-3da1-4602-9c46-d22257edc1ee', 'filename': 'test_doc.txt', 'mime_type': 'text/plain', 'size_bytes': 597, 'status': 'uploaded', 'created_at': '2026-11-20T10:57:02'}]
+Document ID: dd9b9742-fb4b-44ff-ba7c-bdc821841b4c status: uploaded
+
+=== WAIT & CHECK PIPELINE ===
+  [0] pipeline: {'total_documents': 1, 'done': 1, 'pending': 0, 'processing': 0, 'error': 0, 'knowledge_items_count': 1}
+
+=== DOCUMENTS ===
+  test_doc.txt status=done error=None
+
+=== KNOWLEDGE ITEMS ===
+200 <class 'list'>
+  count: 1
+  [TEXT] MIIMS GTM AI — Plateforme de stratégie Go-To-Market assistée par IA.
+
+Notre plateforme réduit le tem...
+
+=== AI HEALTH ===
+404 {'detail': 'Not Found'}
+
+=== GENERATE STRATEGY ===
+201 {'id': '5ca3b6f7-3647-4252-9987-076f97426620', 'project_id': '03d17ad6-3da1-4602-9c46-d22257edc1ee', 'version': 1, 'status': 'draft', 'value_proposition': 'Plateforme IA GTM permet à Directeurs Marketing de Lancer en 6 mois grâce à une approche innovante et différenciée.', 'icp': 'Profil client idéal : Directeurs Marketing. Secteur : B2B SaaS.', 'key_messages': '1. Plateforme IA GTM simplifie Lancer en 6 mois.\n2. ROI mesurable.\n3. Intégration facile.', 'pain_points': '1. Processus manuels chronophages\n2. Manque de données fiables\n3. Solutions trop complexes', 'benefits': '1. Gain de temps\n2. Visibilité accrue\n3. Meilleure conversion', 'objections': 'Q: Prix trop élevé ?\nR: ROI prouvé.\nQ: Trop complexe ?\nR: Onboarding rapide.', 'cta': 'Démarrez votre essai gratuit de Plateforme IA GTM.', 'approved_by': None, 'rejection_reason': None, 'created_at': '2026-11-20T10:57:03', 'updated_at': '2026-11-20T10:57:03'}
+
+=== GENERATE CLAIMS ===
+201 <class 'list'>
+  [BENEFIT] Plateforme IA GTM réduit le temps de mise en marché de 40%... status=unverified
+  [PERFORMANCE] Plateforme IA GTM traite 10 000 requêtes/seconde sans latence... status=unverified
+  [FEATURE] Intégration native avec 50+ outils du marché... status=unverified
+  [PROOF] 98% de satisfaction client sur 500+ déploiements... status=unverified
+  [DIFFERENTIATOR] Seul Plateforme IA GTM offre une IA explicable et auditée... status=unverified
+
+=== DONE ===

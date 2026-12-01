@@ -1,0 +1,20 @@
+﻿=== AI HEALTH ===
+(200, {'configured': False, 'provider': None, 'model': None, 'message': "Provider IA 'openrouter' non configuré (clé API manquante)."})
+Login OK: True
+Upload: 201 doc status: uploaded
+Pipeline: {'total_documents': 1, 'done': 1, 'pending': 0, 'processing': 0, 'error': 0, 'knowledge_items_count': 1}
+Knowledge items: 1
+
+=== STRATEGY ===
+status: 201
+value_proposition: Produit Test permet à Equipes produit de Valider le pipeline IA grâce à une approche innovante et différenciée.
+icp: Profil client idéal : Equipes produit. Secteur : B2B.
+
+=== CLAIMS ===
+status: 201 count: 6
+  [BENEFIT] Produit Test réduit le temps de mise en marché de 40%... (unverified)
+  [PERFORMANCE] Produit Test traite 10 000 requêtes/seconde sans latence... (unverified)
+  [FEATURE] Intégration native avec 50+ outils du marché... (unverified)
+  [PROOF] 98% de satisfaction client sur 500+ déploiements... (unverified)
+
+DONE
